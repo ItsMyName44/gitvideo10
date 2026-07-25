@@ -1,0 +1,41 @@
+body::-webkit-scrollbar {
+width: var(--sb-size);
+}
+body::-webkit-scrollbar-track {
+background: var(--sb-track-color);
+border-radius: 1rem;
+}
+body::-webkit-scrollbar-thumb {
+background: var(--sb-thumb-color);
+border-radius: 1rem;
+}
+section.header { text-align: center; }
+section.header .title {
+font-size: calc(20px + (100 - 20) * ((100vw - 300px) / (1600 - 300)));
+font-weight: 200;
+background: linear-gradient(to right, orangered 50%, dodgerblue 60%);
+background-size: 200% auto;
+background-clip: border-box;
+color: #fff;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+animation: move 5s linear infinite;
+display: inline-block;
+}
+
+div.header2 { text-align: center; font-family: "AuXDotBitC";}
+div.header2 .title { 
+font-size: calc(20px + (100 - 20) * ((100vw - 300px) / (1600 - 300)));
+font-weight: 200;
+background: linear-gradient(to right, rgb(255, 0, 208) 50%, rgb(7, 168, 18) 60%);
+background-size: 200% auto;
+background-clip: border-box;
+color: #fff;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+animation: move 5s linear infinite;
+display: inline-block;
+}
+@keyframes move {
+to { background-position: 200% center; }
+}
