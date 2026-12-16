@@ -86,7 +86,18 @@ bottom: 0;
 align-items: center;
 justify-content: space-between;
 align-self: stretch;
+font-family: 'Ariadna';
 }
+.mx-auto button{
+animation: 21s anknp infinite;
+letter-spacing: 2px;
+}
+@keyframes anknp {
+0% { color: lawngreen; letter-spacing: 2px; }
+50% { color: orange; letter-spacing: 5px; }
+100% { color: lawngreen; letter-spacing: 2px; }
+}
+
 #myNav1, #myNav2, #myNav3, #myNav4, #myNav5{
 background-color: rgb(10, 1, 36);
 color: wheat;
